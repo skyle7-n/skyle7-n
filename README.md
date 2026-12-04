@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi there, I'm Skyle! 👋
 
-<!--
-**skyle7-n/skyle7-n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 About Me
 
-Here are some ideas to get you started:
+I'm an IT student and aspiring Software Developer from Kenya.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Currently studying Information Technology.
+- 🌱 Learning Java, Python, HTML, CSS and JavaScript.
+- 💡 Interested in Web Development and Software Engineering.
+- 🚀 Building projects and improving my coding skills.
+- 🎯 Goal: Become a skilled Software Developer.
+
+🛠️ Languages and Tools
+
+- Java
+- Python
+- HTML
+- CSS
+- JavaScript
+- MySQL
+- Git and GitHub
+
+📂 My Projects
+
+- RentEase – A landlord and tenant management website.
+- CampusHost – A hostel booking system.
+
+📫 Connect With Me
+
+- GitHub: @skyle7-n
+
+✨ Fun Fact
+
+I'm learning something new every day and turning ideas into code!## Hi there 👋
